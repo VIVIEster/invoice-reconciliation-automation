@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+  <invoiceKey>INV-2026-0004</invoiceKey>
+  <invoiceNumber>1004</invoiceNumber>
+  <supplier>Supplier Delta</supplier>
+  <grossAmount>1540.75</grossAmount>
+  <status>AUTHORIZED</status>
+</invoice>

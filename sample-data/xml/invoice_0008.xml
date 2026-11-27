@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+  <invoiceKey>INV-2026-0008</invoiceKey>
+  <invoiceNumber>1008</invoiceNumber>
+  <supplier>Supplier Theta Trading</supplier>
+  <grossAmount>99.90</grossAmount>
+  <status>AUTHORIZED</status>
+</invoice>

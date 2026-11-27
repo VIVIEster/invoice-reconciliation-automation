@@ -1,0 +1,13 @@
+{
+  "records": 10,
+  "expected_results": {
+    "RECONCILED": 3,
+    "MISSING_IN_ERP": 2,
+    "CANCELED": 1,
+    "SOURCE_MISMATCH": 1,
+    "REVIEW_MISSING_XML": 1,
+    "ERP_ONLY": 1,
+    "XML_MISMATCH": 1
+  },
+  "note": "All data is synthetic and created for portfolio demonstration."
+}
